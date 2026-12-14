@@ -58,7 +58,7 @@ window.PWND3MIC = {
       rol: "Miembro",
       rango: "Hacker",
       maquinas: 33,
-      bio: "Nivel 60 en HTB, en la plataforma desde 2022.",
+      bio: "Nivel 80 en HTB, en la plataforma desde 2022.",
       certs: ["CWES", "CJCA", "ISO 27001 Lead Auditor", "NIST CSF Implementer"],
       temporadas: [{ nombre: "Season 12", puesto: 251 }],
       url: "https://app.hackthebox.com/users/1083683",
