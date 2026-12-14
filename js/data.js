@@ -57,7 +57,7 @@ window.PWND3MIC = {
     {
       alias: "Ch4mp1",
       rol: "Miembro",
-      rango: "Prodigy",
+      rango: "Pro Hacker",
       maquinas: 56,
       bio: "Nivel 80 en HTB, en la plataforma desde 2022.",
       certs: ["CWES", "CJCA", "ISO 27001 Lead Auditor", "NIST CSF Implementer"],
