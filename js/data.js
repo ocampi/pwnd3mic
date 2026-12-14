@@ -72,6 +72,10 @@ window.PWND3MIC = {
   // fecha ("2026" o "2026-10"), formato, equipos (total de participantes) y puntos.
   ctfs: [
     {
+      nombre: "CTF del HICS 2026 (Healthcare Industry Cybersecurity Summit)",
+      puesto: 1,
+    },
+    {
       nombre: "Ejercicio Nacional de Ciberseguridad (ANCI)",
       fecha: "2026-10", // 29 de octubre de 2026, 14 retos completados
       puesto: 34,
