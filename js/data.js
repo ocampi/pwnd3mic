@@ -73,6 +73,7 @@ window.PWND3MIC = {
   ctfs: [
     {
       nombre: "CTF del HICS 2026 (Healthcare Industry Cybersecurity Summit)",
+      fecha: "2026-12",
       puesto: 1,
     },
     {
