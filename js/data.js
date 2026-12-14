@@ -12,6 +12,10 @@ window.PWND3MIC = {
     pais: "Chile",
     fundado: null, // año de fundación, o null para no mostrarlo
     enfoque: ["Hack The Box", "CTF", "pentesting"],
+    // Puesto del equipo en las Seasons de HTB, la más reciente primero.
+    // La primera se muestra en las cifras de la portada.
+    // Season 12: ranking final de equipos (575 puntos, 7 user y 7 system flags).
+    temporadas: [{ nombre: "Season 12", puesto: 174, puestoPais: 1 }],
   },
 
   // Lo que escribe la terminal de la portada.

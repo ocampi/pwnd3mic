@@ -49,11 +49,15 @@
   $("pie-info").textContent = D.equipo.pais + (D.equipo.fundado ? " · desde " + D.equipo.fundado : "");
 
   var reales = function (l) { return l.filter(function (x) { return !x.ejemplo; }); };
-  var cifras = [
+  var temporada = (D.equipo.temporadas || [])[0];
+  var cifras = (temporada ? [
+    temporada.puestoPais ? ["en " + D.equipo.pais + " · " + temporada.nombre, "#" + temporada.puestoPais] : null,
+    ["mundial · " + temporada.nombre, "#" + temporada.puesto],
+  ] : []).filter(Boolean).concat([
     ["miembros", reales(D.miembros).length],
     ["roots en HTB", D.miembros.reduce(function (s, m) { return s + (m.maquinas || 0); }, 0)],
     ["CTFs jugados", reales(D.ctfs).length],
-  ];
+  ]);
   cifras.forEach(function (c) {
     $("cifras").appendChild(el("div", {}, [
       el("dd", { text: String(c[1]) }),
