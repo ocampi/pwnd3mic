@@ -22,7 +22,7 @@ Sitio web del equipo pwnd3mic (Hack The Box, CTFs y pentesting). Es un sitio est
 
 Todo se edita en `js/data.js`. Lo que no tiene datos no se muestra.
 
-- **Miembros:** agrega o edita entradas en `miembros`. El contador de roots de la portada es la suma de `maquinas`.
+- **Miembros:** agrega o edita entradas en `miembros`. El contador de roots de la portada es la suma de `maquinas`. Con `temporadas` se muestra el puesto de cada uno en las Seasons de HTB, por ejemplo `[{ nombre: "Season 12", puesto: 251 }]`.
 - **CTFs:** agrega la competencia al inicio de `ctfs`. Solo `nombre` y `puesto` son obligatorios. Con `equipos` el puesto se muestra como "#6 / 120".
 - **Contacto:** rellena la `url` de cada enlace en `enlaces`. Los que quedan vacíos no aparecen.
 

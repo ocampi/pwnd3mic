@@ -82,7 +82,9 @@
       (m.certs || []).length ? el("div", { class: "certs" }, m.certs.map(function (c) {
         return el("span", { class: "chip cert", text: c });
       })) : null,
-      chips([m.rango, m.maquinas + " roots"]),
+      chips([m.rango, m.maquinas + " roots"].concat((m.temporadas || []).map(function (t) {
+        return t.nombre + " #" + t.puesto;
+      }))),
       perfiles.length ? el("div", { class: "perfiles" }, perfiles) : null,
     ]));
   });

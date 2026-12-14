@@ -34,8 +34,9 @@ window.PWND3MIC = {
   ],
 
   // Datos tomados de Hack The Box el 2026-11-09. "maquinas" son roots (system owns).
-  // Opcionales por miembro: certs (lista de certificaciones) y los perfiles
-  // url (Hack The Box), linkedin y github.
+  // Opcionales por miembro: certs (lista de certificaciones), temporadas
+  // (puesto individual en las Seasons de HTB, la más reciente primero)
+  // y los perfiles url (Hack The Box), linkedin y github.
   miembros: [
     {
       alias: "Byokii",
@@ -44,6 +45,7 @@ window.PWND3MIC = {
       maquinas: 202,
       bio: "Sr. AppSec Engineer. Nivel 107 en HTB, en la plataforma desde 2023.",
       certs: ["CWEE", "CAPE", "OSWE", "CPTS", "OSCP+", "eMAPT", "OSWP"],
+      temporadas: [{ nombre: "Season 12", puesto: 451 }],
       url: "https://app.hackthebox.com/users/1688521",
       linkedin: "https://www.linkedin.com/in/byoki/",
     },
@@ -54,6 +56,7 @@ window.PWND3MIC = {
       maquinas: 33,
       bio: "Nivel 60 en HTB, en la plataforma desde 2022.",
       certs: ["CWES", "CJCA", "ISO 27001 Lead Auditor", "NIST CSF Implementer"],
+      temporadas: [{ nombre: "Season 12", puesto: 251 }],
       url: "https://app.hackthebox.com/users/1083683",
       linkedin: "https://www.linkedin.com/in/ocampillay/",
     },
