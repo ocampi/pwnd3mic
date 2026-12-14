@@ -37,9 +37,10 @@ window.PWND3MIC = {
     { nombre: "Correo", url: "", detalle: "Contacto directo" },
   ],
 
-  // Datos tomados de Hack The Box el 2026-11-09. "maquinas" son roots (system owns).
+  // Datos tomados de Hack The Box: Byokii el 2026-11-09, Ch4mp1 el 2026-12-14.
+  // "maquinas" son roots (system owns).
   // Opcionales por miembro: certs (lista de certificaciones), temporadas
-  // (puesto individual en las Seasons de HTB, la más reciente primero)
+  // (puesto individual en las Seasons de HTB, la más reciente primero; tier opcional)
   // y los perfiles url (Hack The Box), linkedin y github.
   miembros: [
     {
@@ -56,11 +57,11 @@ window.PWND3MIC = {
     {
       alias: "Ch4mp1",
       rol: "Miembro",
-      rango: "Hacker",
-      maquinas: 33,
+      rango: "Prodigy",
+      maquinas: 56,
       bio: "Nivel 80 en HTB, en la plataforma desde 2022.",
       certs: ["CWES", "CJCA", "ISO 27001 Lead Auditor", "NIST CSF Implementer"],
-      temporadas: [{ nombre: "Season 12", puesto: 251 }],
+      temporadas: [{ nombre: "Season 12", puesto: 251, tier: "Holo" }],
       url: "https://app.hackthebox.com/users/1083683",
       linkedin: "https://www.linkedin.com/in/ocampillay/",
     },

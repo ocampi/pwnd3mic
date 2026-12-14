@@ -87,7 +87,7 @@
         return el("span", { class: "chip cert", text: c });
       })) : null,
       chips([m.rango, m.maquinas + " roots"].concat((m.temporadas || []).map(function (t) {
-        return t.nombre + " #" + t.puesto;
+        return t.nombre + " #" + t.puesto + (t.tier ? " · " + t.tier : "");
       }))),
       perfiles.length ? el("div", { class: "perfiles" }, perfiles) : null,
     ]));
